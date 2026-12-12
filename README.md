@@ -3,6 +3,8 @@
 this site is all about the human brain, it descides the parts of human 
 and how it functions
 
+Visit site at https://red0x-106.github.io/Human-Brain/
+
 <img width="1918" height="907" alt="image" src="https://github.com/user-attachments/assets/95236c61-c64e-4eed-8016-9d8aa05b198b" />
 
 
